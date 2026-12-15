@@ -1,0 +1,20 @@
+# Only build inputs enter the context, even when building from a working tree.
+**
+!package.json
+!pnpm-lock.yaml
+!pnpm-workspace.yaml
+!vendor/
+!vendor/gonja/
+!vendor/gonja/*.tgz
+!vendor/gonja/SHA256SUMS
+!next.config.ts
+!tsconfig.json
+!public/
+!public/**
+!src/
+!src/**
+**/.env*
+**/*.key
+**/*.pem
+**/*.p12
+**/*.kubeconfig

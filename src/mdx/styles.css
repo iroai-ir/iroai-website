@@ -1,0 +1,96 @@
+/*
+ * Portal entry for MDX output: Raasta renderer CSS (self-hosted KaTeX fonts),
+ * --rst-* -> --portal-* token bridge, and the allowlisted component styles.
+ * Import once in the portal layout: import '@/mdx/styles.css'
+ */
+@import './raasta.generated.css';
+@import './components.css';
+
+.rst-content {
+  --rst-fg: var(--portal-fg);
+  --rst-fg-muted: var(--portal-muted);
+  --rst-border: var(--portal-border);
+  --rst-surface: var(--portal-surface-elevated);
+  --rst-surface-2: var(--portal-surface-elevated);
+  --rst-accent: var(--portal-accent);
+  --rst-accent-fg: var(--portal-accent-fg);
+  --rst-code-bg: var(--portal-surface-elevated);
+  --rst-warning: var(--portal-honor-gold);
+  --rst-danger: var(--portal-national-red);
+  --rst-success: var(--portal-national-green);
+  --rst-radius: var(--portal-radius-md, 4px);
+  --rst-font-sans: var(--portal-font-sans, inherit);
+  --rst-font-mono: var(--portal-font-mono, 'JetBrains Mono', ui-monospace, monospace);
+  --rst-line-height: 1.8;
+  --rst-content-max-width: none;
+  color: var(--portal-fg);
+}
+:root[data-theme='dark'] .rst-content {
+  color-scheme: dark;
+}
+:root[data-theme='light'] .rst-content {
+  color-scheme: light;
+}
+.rst-content:lang(en) {
+  --rst-line-height: 1.65;
+}
+.rst-content :is(h1, h2, h3, h4) {
+  line-height: 1.35;
+}
+.rst-content :is(h1, h2, h3, h4):lang(en) {
+  letter-spacing: -0.02em;
+}
+.rst-content h2 {
+  border-block-end-color: var(--portal-border);
+}
+.rst-content :is(h2, h3)[id] {
+  scroll-margin-block-start: 6rem;
+}
+.rst-content .rst-code-block {
+  direction: ltr;
+  text-align: left;
+  unicode-bidi: isolate;
+  border: 1px solid var(--portal-border);
+  border-radius: var(--portal-radius-md, 4px);
+  background: var(--portal-surface-elevated);
+  overflow: hidden;
+}
+.rst-content .rst-code-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  min-block-size: 2.1em;
+  padding-inline: 0.75em;
+  border-block-end: 1px solid var(--portal-border);
+  color: var(--portal-muted);
+  font-size: 0.8em;
+}
+.rst-content :is(.rst-math, .katex-display) {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+.rst-content .rst-math-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+.rst-content table {
+  font-variant-numeric: tabular-nums;
+}
+.rst-content :is(th, thead td) {
+  background: var(--portal-surface-elevated);
+}
+.rst-content :is(th, td) {
+  border-color: var(--portal-border);
+}
+.rst-content img {
+  border-radius: var(--portal-radius-md, 4px);
+}
+.rst-content blockquote {
+  border-inline-start-color: var(--portal-border-strong);
+}
+.rst-content :is(code):not(pre code) {
+  border-radius: var(--portal-radius-xs, 2px);
+}
+.rst-content.rst-pk-fallback pre {
+  white-space: pre-wrap;
+}

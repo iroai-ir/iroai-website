@@ -1,0 +1,39 @@
+/* Maps Payload admin theme variables onto --portal-* (component previews) and --rst-* (editor chrome). */
+.rst-pk-admin-field {
+  --portal-bg: var(--theme-bg);
+  --portal-surface: var(--theme-input-bg, var(--theme-elevation-0));
+  --portal-surface-elevated: var(--theme-elevation-50);
+  --portal-border: var(--theme-elevation-150);
+  --portal-border-strong: var(--theme-elevation-250);
+  --portal-fg: var(--theme-text);
+  --portal-muted: var(--theme-elevation-600);
+  --portal-primary: var(--theme-elevation-900);
+  --portal-primary-fg: var(--theme-elevation-0);
+}
+.rst-pk-admin-field .rst-editor {
+  --rst-bg: var(--theme-input-bg, var(--theme-elevation-0));
+  --rst-surface: var(--theme-elevation-50);
+  --rst-surface-2: var(--theme-elevation-100);
+  --rst-fg: var(--theme-text);
+  --rst-fg-muted: var(--theme-elevation-600);
+  --rst-border: var(--theme-elevation-150);
+  --rst-accent: var(--portal-accent);
+  --rst-accent-fg: var(--portal-accent-fg);
+  --rst-danger: var(--theme-error-500);
+  --rst-warning: var(--theme-warning-500);
+  --rst-success: var(--theme-success-500);
+  --rst-code-bg: var(--theme-elevation-100);
+  --rst-radius: var(--portal-radius-sm);
+}
+.rst-pk-admin-field.error .rst-editor {
+  border-color: var(--theme-error-500);
+}
+.rst-pk-admin-field.read-only .rst-editor {
+  opacity: 0.85;
+}
+.rst-pk-admin-field__loading {
+  min-block-size: 18rem;
+  border: 1px solid var(--theme-elevation-150);
+  border-radius: var(--style-radius-s, 4px);
+  background: var(--theme-input-bg, var(--theme-elevation-0));
+}

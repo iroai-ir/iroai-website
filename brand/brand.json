@@ -1,0 +1,96 @@
+{
+  "organization": {
+    "shortName": "IrOAI",
+    "fullNameEn": "Iran Olympiad of Artificial Intelligence",
+    "governingBodyEn": "Young Scholars Club - Ministry of Education",
+    "primaryLocale": "fa",
+    "supportedLocales": [
+      "fa",
+      "en"
+    ]
+  },
+  "assets": {
+    "iroaiLogoLight": "brand/iroai-logo.png",
+    "iroaiLogoDark": "brand/iroai-logo-dark.png",
+    "iroaiLogoSquare": "brand/iroai-logo-square.png",
+    "faviconPng": "brand/iroai-favicon.png",
+    "faviconIco": "brand/favicon.ico",
+    "governingBodyLogoLight": "brand/ysc-logo.svg",
+    "governingBodyLogoDark": "brand/ysc-logo-dark.svg",
+    "governingBodyLogoPng": "brand/ysc-logo.png"
+  },
+  "extractedLogoColors": {
+    "iroaiNavy": "#0A2D54",
+    "iroaiGreen": "#018340",
+    "iroaiRed": "#E81D20",
+    "iroaiSilverNode": "#8B9EB7",
+    "yscGreen": "#008D36",
+    "yscRed": "#E20613"
+  },
+  "geometry": {
+    "radiusPreset": "balanced",
+    "radii": {
+      "xs": "6px",
+      "sm": "8px",
+      "md": "12px",
+      "lg": "16px"
+    },
+    "borderWidth": "1px",
+    "maxContentWidth": "1240px",
+    "proseMaxWidth": "72ch"
+  },
+  "typography": {
+    "faSans": "Vazirmatn",
+    "enSans": "IBM Plex Sans",
+    "mono": "JetBrains Mono",
+    "tabularNumerals": true
+  },
+  "palettes": {
+    "light": {
+      "bg": "#FAF9F6",
+      "surface": "#FFFFFF",
+      "surfaceElevated": "#F3F4F7",
+      "border": "#D9DFEA",
+      "borderStrong": "#B8C2D4",
+      "fg": "#0E1525",
+      "muted": "#4B566B",
+      "primary": "#0A2D54",
+      "primaryFg": "#F6F3EA",
+      "accent": "#0B7285",
+      "accentFg": "#FFFFFF",
+      "ceremonialGreen": "#239F40",
+      "ceremonialRed": "#DA0000",
+      "honorGold": "#9A7428"
+    },
+    "dark": {
+      "bg": "#0B101B",
+      "surface": "#121929",
+      "surfaceElevated": "#182236",
+      "border": "#243047",
+      "borderStrong": "#354563",
+      "fg": "#F3F0E6",
+      "muted": "#9AA6BC",
+      "primary": "#F3F0E6",
+      "primaryFg": "#0B101B",
+      "accent": "#18B7C6",
+      "accentFg": "#07111A",
+      "ceremonialGreen": "#239F40",
+      "ceremonialRed": "#DA0000",
+      "honorGold": "#C8A04A"
+    }
+  },
+  "chrome": {
+    "headerVariant": "institutional",
+    "footerVariant": "institutional-multi",
+    "topNationalAccentRule": true,
+    "showGoverningBodyInFooter": true,
+    "showGoverningBodyInTopBar": true
+  },
+  "guidelines": {
+    "avoidGradients": false,
+    "useRestrainedLiquidGlass": true,
+    "avoidNeonAiGlows": true,
+    "avoidPillButtons": true,
+    "preferHairlineBordersOverHeavyShadows": true
+  }
+}

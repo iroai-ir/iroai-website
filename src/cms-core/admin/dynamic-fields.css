@@ -1,0 +1,144 @@
+.cms-dyn {
+  margin-block-end: var(--base);
+}
+.cms-dyn__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr));
+  gap: calc(var(--base) * 0.75) var(--base);
+  padding: var(--base);
+  border: 1px solid var(--theme-elevation-100);
+  border-radius: var(--style-radius-m);
+  background: var(--theme-elevation-0);
+}
+.cms-dyn__field {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--base) * 0.25);
+  min-width: 0;
+}
+.cms-dyn__field--wide {
+  grid-column: 1 / -1;
+}
+.cms-dyn__input {
+  font-family: var(--font-body);
+  width: 100%;
+  border: 1px solid var(--theme-elevation-150);
+  border-radius: var(--style-radius-s);
+  background: var(--theme-input-bg);
+  color: var(--theme-elevation-800);
+  font-size: 1rem;
+  min-height: calc(var(--base) * 2);
+  padding-block: calc(var(--base) * 0.4);
+  padding-inline: calc(var(--base) * 0.75);
+  box-shadow: 0 2px 2px -1px rgba(0, 0, 0, 0.1);
+}
+.cms-dyn__input:hover {
+  border-color: var(--theme-elevation-250);
+}
+.cms-dyn__input:focus {
+  border-color: var(--theme-elevation-400);
+  outline: 0;
+}
+.cms-dyn__input:disabled {
+  background: var(--theme-elevation-100);
+  color: var(--theme-elevation-400);
+}
+.cms-dyn__input--short {
+  max-width: 14rem;
+}
+.cms-dyn__field--error .cms-dyn__input {
+  border-color: var(--theme-error-400);
+  background: var(--theme-error-50);
+}
+.cms-dyn__pair {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  gap: calc(var(--base) * 0.5);
+}
+.cms-dyn__pair-item {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--base) * 0.2);
+}
+.cms-dyn__lang {
+  font-size: 0.75rem;
+  color: var(--theme-elevation-500);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.cms-dyn__checkbox {
+  display: inline-flex;
+  align-items: center;
+  gap: calc(var(--base) * 0.4);
+  min-height: calc(var(--base) * 2);
+  cursor: pointer;
+}
+.cms-dyn__checkbox input {
+  inline-size: 1rem;
+  block-size: 1rem;
+  accent-color: var(--theme-success-500);
+}
+.cms-dyn__checkbox--unknown {
+  color: var(--theme-warning-600, var(--theme-elevation-600));
+}
+.cms-dyn__terms {
+  display: flex;
+  flex-wrap: wrap;
+  gap: calc(var(--base) * 0.25) var(--base);
+  padding-block: calc(var(--base) * 0.5);
+  padding-inline: var(--base);
+  border: 1px solid var(--theme-elevation-100);
+  border-radius: var(--style-radius-m);
+}
+.cms-dyn__asset {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: calc(var(--base) * 0.5);
+}
+.cms-dyn__asset-name {
+  max-inline-size: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--theme-elevation-800);
+}
+.cms-dyn__button {
+  font: inherit;
+  cursor: pointer;
+  border: 1px solid var(--theme-elevation-800);
+  border-radius: var(--style-radius-s);
+  background: var(--theme-elevation-800);
+  color: var(--theme-elevation-0);
+  padding-block: calc(var(--base) * 0.3);
+  padding-inline: calc(var(--base) * 0.75);
+}
+.cms-dyn__button--ghost {
+  background: transparent;
+  color: var(--theme-elevation-800);
+  border-color: var(--theme-elevation-250);
+}
+.cms-dyn__button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.cms-dyn__help,
+.cms-dyn__note {
+  margin: 0;
+  color: var(--theme-elevation-500);
+  font-size: 0.8125rem;
+}
+.cms-dyn__error {
+  margin: 0;
+  color: var(--theme-error-500);
+  font-size: 0.8125rem;
+  white-space: pre-line;
+}
+.cms-swatch {
+  display: inline-block;
+  inline-size: 1.25rem;
+  block-size: 1.25rem;
+  margin-block-start: calc(var(--base) * 0.25);
+  border: 1px solid var(--theme-elevation-150);
+  border-radius: var(--style-radius-s);
+}

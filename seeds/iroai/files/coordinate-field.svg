@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 440" width="1080" height="440" preserveAspectRatio="none" fill="none" stroke="black">
+  <defs>
+    <path id="curve" d="M-80 368C165 428 215 451 318 277S482 28 659 117 942 347 1145 -40"/>
+    <g id="set" stroke-width=".85">
+      <use href="#curve"/>
+      <use href="#curve" transform="translate(10 5)"/>
+      <use href="#curve" transform="translate(20 10)"/>
+      <use href="#curve" transform="translate(30 15)"/>
+    </g>
+    <g id="cross" stroke-width="1.35"><path d="M-5 0H5M0-5V5"/></g>
+    <g id="point" stroke-width="1.4">
+      <circle r="7"/><circle r="2.5" fill="black" stroke="none"/>
+    </g>
+  </defs>
+  <g opacity=".6">
+    <use href="#set" transform="translate(-80 -40)" opacity=".35"/>
+    <use href="#set" transform="translate(-40 -20)" opacity=".6"/>
+    <use href="#set"/>
+    <use href="#set" transform="translate(40 20)"/>
+    <use href="#set" transform="translate(80 40)" opacity=".85"/>
+    <use href="#set" transform="translate(120 60)" opacity=".7"/>
+    <use href="#set" transform="translate(160 80)" opacity=".5"/>
+    <use href="#set" transform="translate(200 100)" opacity=".3"/>
+  </g>
+  <g opacity=".62" stroke-width=".9">
+    <path d="M135 469 360 233 540 34 844 126 1043 393M232 -12 360 233 659 117 1020 30M360 233 597 411 844 126" />
+    <path stroke-dasharray="4 6" d="M360 0V440M250 233H1080M540 0V440M659 0V440M100 34H1080M844 0V440M0 411H1080"/>
+  </g>
+  <use href="#point" x="360" y="233"/><use href="#point" x="540" y="34"/>
+  <use href="#point" x="597" y="411"/><use href="#point" x="1020" y="30"/>
+  <use href="#cross" x="360" y="34"/><use href="#cross" x="360" y="411"/>
+  <use href="#cross" x="844" y="34"/><use href="#cross" x="844" y="411"/>
+  <use href="#cross" x="1043" y="233"/>
+</svg>

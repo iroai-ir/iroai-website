@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.pdf binary
+*.png binary
+*.ico binary
+*.tgz binary
+*.woff2 binary
+src/migrations/* linguist-generated=true whitespace=-space-before-tab
+src/payload-types.ts linguist-generated=true
+src/mdx/raasta.generated.css linguist-generated=true

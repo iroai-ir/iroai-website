@@ -1,0 +1,116 @@
+.cms-asset-field__card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 0.85rem;
+  background: var(--theme-elevation-50, #f7f7f8);
+  border: 1px solid var(--theme-elevation-150, #ddd);
+  border-radius: var(--style-radius-m, 8px);
+}
+
+.cms-asset-field__preview {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  min-inline-size: 0;
+}
+
+.cms-asset-field__thumb {
+  flex: none;
+  display: grid;
+  place-items: center;
+  inline-size: 4.5rem;
+  block-size: 4.5rem;
+  overflow: hidden;
+  border: 1px solid var(--theme-elevation-150, #ddd);
+  border-radius: var(--style-radius-s, 6px);
+  background: var(--theme-bg, #fff);
+}
+
+.cms-asset-field__thumb img {
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: contain;
+}
+
+.cms-asset-field__ext {
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--theme-elevation-700, #555);
+}
+
+.cms-asset-field__info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  min-inline-size: 0;
+  flex: 1;
+}
+
+.cms-asset-field__name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--theme-text, #111);
+  text-decoration: none;
+}
+
+.cms-asset-field__name:hover {
+  text-decoration: underline;
+}
+
+.cms-asset-field__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  color: var(--theme-elevation-600, #666);
+  font-size: 0.78rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.cms-asset-field__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.cms-asset-field__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  padding-block: 0.45rem;
+  padding-inline: 0.85rem;
+  border: 1px solid var(--theme-elevation-250, #ccc);
+  border-radius: var(--style-radius-s, 6px);
+  background: var(--theme-input-bg, #fff);
+  color: var(--theme-text, #111);
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.cms-asset-field__btn:hover:not(:disabled) {
+  border-color: var(--theme-elevation-500, #888);
+}
+
+.cms-asset-field__btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.cms-asset-field__btn--ghost {
+  background: transparent;
+  color: var(--theme-elevation-700, #555);
+}
+
+.cms-asset-field__error {
+  margin: 0;
+  color: var(--theme-error-500, #c62828);
+  font-size: 0.82rem;
+}

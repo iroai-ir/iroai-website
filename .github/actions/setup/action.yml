@@ -1,0 +1,17 @@
+name: Set up portal dependencies
+description: Install the locked toolchain and verify vendored packages
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+      with:
+        node-version: "24"
+        package-manager-cache: false
+    - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+      with:
+        cache: true
+    - shell: bash
+      run: |
+        (cd vendor/gonja && sha256sum -c SHA256SUMS)
+        pnpm install --frozen-lockfile
+        echo "PAYLOAD_SECRET=$(openssl rand -hex 32)" >> "$GITHUB_ENV"
